@@ -1,0 +1,119 @@
+model,file,phone_name,title,tracks,size,crc16,sha256,source,location
+X70,Panasonic/X70/01_Preset/01 Breaks Free.mmf,Breaks Free,Breaks Free,MTR1 MTR2 MTR3 MTR4 ATR0,8033,ced9,9e5179bce917ac1daedceaf22f53a271cc6a957f0f811f029dbe2175318d3559,PCPKX70E11.cpk,193035:8033
+X70,Panasonic/X70/01_Preset/02 Cuernavaca.mmf,Cuernavaca,Cuernavaca,MTR1 MTR2 MTR3 MTR4,8873,c9f7,031a188a87e51444d66d6224b5ce568126f93434225b7c539ddcf979f3c18421,PCPKX70E11.cpk,201227:8873
+X70,Panasonic/X70/01_Preset/03 Solid Soda.mmf,Solid Soda,Solid Soda,MTR1 MTR2 MTR3 ATR0,5941,3b5d,0e6feacba5808906410a13863ecfda795c238fffe22511d140efe14d0d1df825,PCPKX70E11.cpk,210187:5941
+X70,Panasonic/X70/01_Preset/04 Funky Beats.mmf,Funky Beats,Dot Beat,MTR1 MTR3 MTR4 ATR0,5129,7ca0,8296abb3b87b910a8fd8bc8b8486868805075912e1c0c8d00a7a03fd40faf767,PCPKX70E11.cpk,216331:5129
+X70,Panasonic/X70/01_Preset/05 Happy Song.mmf,Happy Song,I's Song 15,MTR1 MTR2 MTR3 MTR4,5075,79aa,5db870e1be012900e4e7f1337cd2eac419dc8bca9bb18173fa2ff301030ac55c,PCPKX70E11.cpk,221707:5075
+X70,Panasonic/X70/01_Preset/06 House Music.mmf,House Music,House dm01,MTR1 MTR2 MTR3 ATR0,3665,39c1,8ec6bd97ddc877199e97723d9005ffa15fc36c506015e114030acd5d26eeec7a,PCPKX70E11.cpk,227083:3665
+X70,Panasonic/X70/01_Preset/07 Madre Mia.mmf,Madre Mia,Madre Mia!,MTR1 MTR2 MTR3 MTR4 ATR0,13768,f7d0,4f8634294634f94118f7da8327ba83ea9305306918d1554f76acc9933c3db8b1,PCPKX70E11.cpk,230923:10240 + 241347:3528
+X70,Panasonic/X70/01_Preset/08 Salsa Berry.mmf,Salsa Berry,SalsaBerry Fill,MTR1 MTR2 MTR3 ATR0,12437,eb8c,b8c24998dde97cf03366db87a92218b59d2095e4f36f1d0f04f64fcd6efa7635,PCPKX70E11.cpk,245003:10240 + 255427:2197
+X70,Panasonic/X70/01_Preset/09 Ring Ring.mmf,Ring Ring,RingRing,MTR1 MTR3 MTR4 ATR0,3799,8d24,646e55f6c90aab2e4fb5dee43d5bd1549ddbab7f7d93384a92fb862f765ac3f5,PCPKX70E11.cpk,257803:3799
+X70,Panasonic/X70/01_Preset/10 Sitar Song.mmf,Sitar Song,Sitar is my Life,MTR1 MTR3 MTR4 ATR0,11601,6559,e817f56e95ae1b7f1d1c6c43be266c4a098ee42e18139adaf67247e495381914,PCPKX70E11.cpk,271115:10240 + 129731:1361
+X70,Panasonic/X70/03_Other/11 SJ304.mmf,,SJ304,MTR1 MTR2 MTR3,576,d043,478404243f86336e10c717c4cb4d4ce6e5a13049ebffa7128cafedf4925ef7d8,PCPKX70E11.cpk,1138323:576
+X70,Panasonic/X70/03_Other/12 Sound 12.mmf,,,MTR1,153,d53d,616f296db16a66e44c4c92bb9ceecb5d096451fdbfe270fb710e6d5409237e44,PCPKX70E11.cpk,1138899:153
+X70,Panasonic/X70/03_Other/13 Sound 13.mmf,,,MTR1,153,f5b4,c4fbbd2ffc12d4e4d3b508e46323c9a9e9a1b7e7d9ca5417febea084ed813387,PCPKX70E11.cpk,1139055:153
+X70,Panasonic/X70/03_Other/14 Sound 14.mmf,,,MTR1,235,8168,6bb48513c691f1fe7084659d5d6b211ec621b5a7893885dc6e110131325e4431,PCPKX70E11.cpk,1139271:235
+X70,Panasonic/X70/03_Other/15 Sound 15.mmf,,,MTR1,235,d90a,b09e29eee2a9dd01482c45db798440ae963f0ac7e483e60979995ad64d2399b5,PCPKX70E11.cpk,1139507:235
+X70,Panasonic/X70/03_Other/16 Sound 16.mmf,,,MTR1,231,4fb7,6bfbf63bd1b77e72cb430558abf1f14aee049297e084d1908f464eba537c4ea0,PCPKX70E11.cpk,1139743:231
+X70,Panasonic/X70/03_Other/17 Sound 17.mmf,,,MTR1,243,2d37,c589b26398478dc335b4c69dff6442696f4a760b3f871dce0ddd71802987e9dc,PCPKX70E11.cpk,1140035:243
+X70,Panasonic/X70/03_Other/18 Sound 18.mmf,,,MTR1,514,e410,02b19daf872b6261215be4f08e5b62703aaae4626e19b4080eed25265030a50f,PCPKX70E11.cpk,1140279:514
+X70,Panasonic/X70/03_Other/19 Sound 19.mmf,,,MTR1,514,66c5,8decc87494404c139338b7caa83c10e0d8059a70f8e52c652e4031af51232c75,PCPKX70E11.cpk,1140795:514
+X70,Panasonic/X70/03_Other/20 SJ301.mmf,,SJ301,MTR1 MTR2 MTR3,513,9523,57c7a0fcb4d6e24a170778ed43d42215da41e673f6c82a2b25e0802d684fa775,PCPKX70E11.cpk,1901355:513
+X70,Panasonic/X70/03_Other/21 Sound 21.mmf,,,MTR1,243,9300,9391086fd0966d91bd662bd62f1a9a47af34023e92d09058c89ee13fe97a7e5d,PCPKX70E11.cpk,1901871:243
+X70,Panasonic/X70/03_Other/22 SJ303.mmf,,SJ303,MTR1 MTR2 MTR3,536,2575,fd4901941cdf7368196c2bf14508a8a666d83e0e3b16fcafef974a46fb39f09e,PCPKX70E11.cpk,1902143:536
+X70,Panasonic/X70/03_Other/21 Sound 21.mmf,,,MTR1,243,9300,9391086fd0966d91bd662bd62f1a9a47af34023e92d09058c89ee13fe97a7e5d,PCPKX70E11.cpk,1902679:243
+X70,Panasonic/X70/03_Other/24 Camera3.mmf,,Camera3,ATR0,1831,8e42,805b2176454e94f29451be7355d9a5b98d1f99325b2ad02d9b890883ee7ed13e,PCPKX70E11.cpk,1902951:1831
+X70,Panasonic/X70/03_Other/21 Sound 21.mmf,,,MTR1,243,9300,9391086fd0966d91bd662bd62f1a9a47af34023e92d09058c89ee13fe97a7e5d,PCPKX70E11.cpk,1904783:243
+X70,Panasonic/X70/02_Ringing/26 Ringing Type 1.mmf,,Ringing Type 1,MTR1,1046,3bb6,9b400fb79d69f5d7baa606f8c5fdabf0403705b3de327d613a97c3189d661843,PCPKX70E11.cpk,1951391:1046
+X70,Panasonic/X70/02_Ringing/27 Ringing Type 2.mmf,,Ringing Type 2,MTR1,1445,5440,4591594693e55d1e83cfa9e79e38ffa479c7143d21be56af1460319ac3addf15,PCPKX70E11.cpk,1952479:1445
+X70,Panasonic/X70/02_Ringing/28 Ringing Type 3.mmf,,Ringing Type 3,MTR1,846,05d8,dc70fd2f2c2428320107e1ad2347994c00e82f0c26e89de61a62384e44bbc48f,PCPKX70E11.cpk,1953967:846
+X70,Panasonic/X70/03_Other/29 Dance_1.mmf,,Dance_1,MTR1 MTR2 MTR3 MTR4,2810,0557,b181b3f50422f057c8354d98bf8ffef41d9a1d008b24f6ce801a27356432b516,PCPKX70E11.cpk,1954855:2810
+X70,Panasonic/X70/03_Other/30 Rock_1.mmf,,Rock_1,MTR1 MTR2 MTR3 MTR4,1970,7343,4350a712e243cc9d00e457246338e8885ebaa6462574a097ef95681f99bf485b,PCPKX70E11.cpk,1957707:1970
+G50,Panasonic/G50/Beep A.mmf,,,MTR5,405,02dc,6e82ee2faed8d6287f7f698dfbf87a14189b802d2c8ba243861780da80f1fffd,G50.zip,Beep A.mmf
+G50,Panasonic/G50/Beep B.mmf,,,MTR5,444,4203,6420317c5b4bc7dab3c7c8b85735f46f43e83600d2925ab007e0752af4c6e964,G50.zip,Beep B.mmf
+G50,Panasonic/G50/Beep C.mmf,,,MTR5,385,1d08,919f9522a23c9a3410a1fe6aa5950dc3c9abd7316ba3dd8bc2381b38a9a873fc,G50.zip,Beep C.mmf
+G50,Panasonic/G50/Bongo beauty.mmf,,,MTR5,11137,1ad9,5931547c127b98c87cda5d88728e78649b49226854a904008d79d908a65c2ad6,G50.zip,Bongo beauty.mmf
+G50,Panasonic/G50/Brush up.mmf,,,MTR5,13648,0e8c,8fc670a3eabaa8086a1d7796c79e479c3b8c11d877aa19448729177a0e9340b2,G50.zip,Brush up.mmf
+G50,Panasonic/G50/Burning Heart.mmf,,,MTR5,13696,c3a8,4d86ccbb7e6b7ad6db7906dd61aecae2ae6c59f9b17456936d5945090148fa6e,G50.zip,Burning Heart.mmf
+G50,Panasonic/G50/Cape of love.mmf,,,MTR5,13558,843e,4da66218326980323c54aaebe403f5e0d87cb998230811c9187e3cd6db91cab5,G50.zip,Cape of love.mmf
+G50,Panasonic/G50/Cartoon Trance.mmf,,,MTR5,12508,9542,755d57104f7f51995bfe0c73a34dd344c718003005d78cecd30219c75a5da79e,G50.zip,Cartoon Trance.mmf
+G50,Panasonic/G50/Death of 80s.mmf,,,MTR5,8484,4fb4,e4fe83782ad173fcca32f3734ef403b464c9f32641f7ba45e1781f83b81b8d93,G50.zip,Death of 80s.mmf
+G50,Panasonic/G50/Dower YYY.mmf,,,MTR5,13502,4478,05d013de870bae3a13c4f5b9e00a17a00b309c46192ed1604d46e2f92e3cce5a,G50.zip,Dower YYY.mmf
+G50,Panasonic/G50/Explosion planet.mmf,,,MTR5,11071,3e60,c1fcaa004379a36fac592bb584206e774236c05e905ccb361fbbaec3b90d63af,G50.zip,Explosion planet.mmf
+G50,Panasonic/G50/Fields.mmf,,,MTR5,14355,201c,ba5dfe5139023635e4500d71bb002cc6d6d4f0cf18ce2b659efddc46cd467c8c,G50.zip,Fields.mmf
+G50,Panasonic/G50/Generate Garage.mmf,,,MTR5,7418,5003,c55d5c57b79f0f1af53fc1a875dca6addbfbd951b66a8f7e1ff74a03e40018ec,G50.zip,Generate Garage.mmf
+G50,Panasonic/G50/Melody A.mmf,,,MTR5,10413,7e80,70dea8d23a5743f89271bfa14bae479420d94b72f4a8437447d9853bf4a6012c,G50.zip,Melody A.mmf
+G50,Panasonic/G50/Melody B.mmf,,,MTR5,6039,c66e,dbbbe6ce6f427054694d557a142817125c8a6cb52eb9b11fa0cdf7588a53f0bc,G50.zip,Melody B.mmf
+G50,Panasonic/G50/Melody C.mmf,,,MTR5,3528,2e2a,4af871c32653bbe73386e9edced6e1de6e16f8eed0f282e98dc32a3430e6b473,G50.zip,Melody C.mmf
+G50,Panasonic/G50/My sweet town.mmf,,,MTR5,12135,7c2a,2ddcf682d2d809f20e2f3469f27ac24d4c0edd428b3f4789d85c913ea76217c6,G50.zip,My sweet town.mmf
+G50,Panasonic/G50/Steppers.mmf,,,MTR5,9261,a86b,839308971f4eacaabc80e3d9aa7b325959a09821a553023ef955b89fd7321e41,G50.zip,Steppers.mmf
+G50,Panasonic/G50/Straight way.mmf,,,MTR5,11147,8c9e,082da36ee32434475775a2d8e3e656da1a3b5a9521476c02411e5012a0ed68f8,G50.zip,Straight way.mmf
+G50,Panasonic/G50/Sunlight.mmf,,,MTR5,9550,1e1b,bf40aca042533942cc8ebdfa378a82310bde3a4a992537a8cf6a8563c3e96b70,G50.zip,Sunlight.mmf
+G60,Panasonic/G60/1987 Networks.mmf,,1987 Networks,MTR1 MTR3 MTR4 ATR0,10281,f518,b7e4fe6588d956f3e637fe17b887ad6e9537cf0801e0fbf2849e71654e57d6a4,G60.zip,1987 Networks.mmf
+G60,Panasonic/G60/808 Kingdom.mmf,,808Kingdom,MTR1 MTR2 MTR3 MTR4 ATR0,7483,2196,fce80ef0f525e823845b2a5d85814decc40a4b745b3881821f2cee4dd22e671c,G60.zip,808 Kingdom.mmf
+G60,Panasonic/G60/AOR.mmf,,AOR dm15,MTR1 MTR2 MTR3 MTR4 ATR0,6454,d39e,4f1e99f7c1ad844e7645dc4fe616ba3b0171ae7a4bdf8b5be2ca40761acabfdb,G60.zip,AOR.mmf
+G60,Panasonic/G60/Beep A.mmf,,Ringing Type 1,MTR1,1036,5849,8c40489b2e73ffe450e25f01426f6f508067c0505c7854720806bc4cce7ff7c6,G60.zip,Beep A.mmf
+G60,Panasonic/G60/Beep B.mmf,,Ringing Type 2,MTR1,1435,c389,cdfa348bb2d68583d60f1e8eb50796a735b7a1452a2a4cd0a6cb157f6a2e889a,G60.zip,Beep B.mmf
+G60,Panasonic/G60/Beep C.mmf,,Ringing Type 3,MTR1,836,9732,e76cd3f330701420b32e5b1ab77968c0fe9364b33af699ddf9657225dc885c06,G60.zip,Beep C.mmf
+G60,Panasonic/G60/Body and Body.mmf,,Body and Body,MTR1 MTR2 MTR3 MTR4 ATR0,6970,64c6,6db59dd7ca7e52d678bc2de3240b615ab2b832e0b27152ad2fec114818a62e80,G60.zip,Body and Body.mmf
+G60,Panasonic/G60/Breaks Free.mmf,,Breaks Free,MTR1 MTR2 MTR3 MTR4 ATR0,8069,ac8f,aa05f56da485ac55114b9c21ee1891f695f8b05d3f6845547985f93bbc4a6466,G60.zip,Breaks Free.mmf
+G60,Panasonic/G60/Digital Storm.mmf,,Digital Storm #41,MTR1 MTR3 MTR4 ATR0,7013,9972,c0ff0e2e4a78049953cb189d2afac53231b6722e29a68760ceea7ab25ca7e0d0,G60.zip,Digital Storm.mmf
+G60,Panasonic/G60/Dot Beat.mmf,,Dot Beat,MTR1 MTR3 MTR4 ATR0,5421,4baf,a740e7d73778a774c8cc1ea62206e1bc226599a012a9b12f52153ff781ca0499,G60.zip,Dot Beat.mmf
+G60,Panasonic/G60/Happy ShangHai.mmf,,HappyShangHai,MTR1 MTR2 MTR3 ATR0,7941,479a,45a9a801da069e7b300d9356b856959cf9f718511e800aebe3e642ae9091a2d8,G60.zip,Happy ShangHai.mmf
+G60,Panasonic/G60/House.mmf,,House dm01,MTR1 MTR2 MTR3 MTR4 ATR0,3936,3f1e,6524dfd9c0106594953561f18e4fefafb321ba6daa9319fef2201ea7fa20a07a,G60.zip,House.mmf
+G60,Panasonic/G60/JCD West St..mmf,,JCD West St.,MTR1 MTR3 MTR4 ATR0,7630,188f,c2c5e036f2652261e5a2c21610f9fc223a02b3e4ede8081c2140829e78d74af3,G60.zip,JCD West St..mmf
+G60,Panasonic/G60/Mars Mine.mmf,,MarsMine,MTR1 MTR2 MTR3 ATR0,6671,3f74,56f99b135b9cac22efee8bc881eab6329f3d9f839a09667d518da138950545ca,G60.zip,Mars Mine.mmf
+G60,Panasonic/G60/Melody A.mmf,,Figaro,MTR1 MTR2 MTR3 MTR4,5907,6550,63d4651ff289510eb5dc53777d59fa4b6cc1df3a7d3d8ed8135e324b46fd7c8f,G60.zip,Melody A.mmf
+G60,Panasonic/G60/Melody B.mmf,,Pastoral_v3k,MTR1 MTR2 MTR3 MTR4 ATR0,7692,ced4,b845b50616a8517ff2443bb97e8840538104d7af13d7eb29b3fc0434767ead6d,G60.zip,Melody B.mmf
+G60,Panasonic/G60/Melody C.mmf,,rap you win,MTR1 MTR2 MTR3 MTR4 ATR0,5982,0ec6,643d7979b8cb4bf26d7d47db59c687302f3b35707821d862ca537cb6be04d127,G60.zip,Melody C.mmf
+G60,Panasonic/G60/RingRing.mmf,,RingRing,MTR1 MTR3 MTR4 ATR0,4037,b999,6567889a0ff552925dfe5c9097717a26a90e136888de66c7f90df8861c082319,G60.zip,RingRing.mmf
+G60,Panasonic/G60/Sequence of Wind.mmf,,Sequence of Wind,MTR1 MTR2 MTR3 MTR4 ATR0,10099,99b3,74c660b6395edaeeb9a49db8864265dc26b09e6ae3e34bc9ef81c2da79bd4786,G60.zip,Sequence of Wind.mmf
+G60,Panasonic/G60/Solid Soda.mmf,,SolidSoda,MTR1 MTR2 MTR3 ATR0,6298,47e4,7f1b1d414ea1600cf045e2707117c358cc4ea53d1f43e2fec20fbc663f59ea91,G60.zip,Solid Soda.mmf
+G60,Panasonic/G60/Sound_10.mmf,,Jingle 2,MTR0,411,930d,c7b5e7c9da0df17e838948159d6aefa16150d34e725a6c17f5deaaa204e41da0,G60.zip,system/j/Sound_10.mmf
+G60,Panasonic/G60/Sound_11.mmf,,Information chime,MTR0,373,b12a,07f0711b6ecd18f0dc7864671aa66ad340ae4e7a3e05a16b1e71ce5650808e40,G60.zip,system/j/Sound_11.mmf
+G60,Panasonic/G60/Sound_12.mmf,,Jingle 8,MTR0,386,a452,1be12cfee91586f563b3819ada651025c5b36df5a703beaec09a159537846164,G60.zip,system/j/Sound_12.mmf
+G60,Panasonic/G60/Sound_13.mmf,,Jingle 6,MTR0,391,b18c,f136d3a5b0c54cd08486115c680cc4f5d6699370fb02192f02af7d076234b911,G60.zip,system/j/Sound_13.mmf
+G60,Panasonic/G60/Sound_14.mmf,,,MTR1 MTR2,1066,54ef,11f13c6114b7631d0ccc1fdbe530dbb8ba2fc6aa56f5a3cdb8ad1834940b49b1,G60.zip,system/j/Sound_14.mmf
+G60,Panasonic/G60/Sound_15.mmf,,Jingle 1,MTR0,411,609b,e1641ea01b7ab21d3d881def75063940a3792e57510e4030bf70ffa0253e1068,G60.zip,system/j/Sound_15.mmf
+G60,Panasonic/G60/Sound_16.mmf,,Jingle 13,MTR0,401,c86c,92fe84fa9b6524493b5988c51616adbecb87047380b0aa3e0a71a7a903671c56,G60.zip,system/j/Sound_16.mmf
+G60,Panasonic/G60/Sound_17.mmf,,Jingle 7,MTR0,398,c96b,e47242f51a40b140a20235cfc605fbe81709f6430b817ac7a93f6040906d03b1,G60.zip,system/j/Sound_17.mmf
+G60,Panasonic/G60/Sound_18.mmf,,Big Band2,MTR1 ATR0,5290,0686,2ae02b9083557e1132018d84ea4b1406f61aae0568edcd962dbffc3b69a43bfa,G60.zip,system/j/Sound_18.mmf
+G60,Panasonic/G60/Sound_19.mmf,,,MTR1,286,f20a,0b8c3c2d5a7addf7bc2748064efff0f9c34a6ece5005c31628c824f050aef248,G60.zip,system/j/Sound_19.mmf
+G60,Panasonic/G60/Sound_20.mmf,,Fire,MTR1 MTR3 ATR0,4679,284b,32c9f92bc79b8cb134aeceb705d930882554b9813fcea4b27c4554447058ea56,G60.zip,system/j/Sound_20.mmf
+G60,Panasonic/G60/Sound_21.mmf,,,MTR1,298,c13a,585bdea30085b3c2790bf8099e96ce28088ca458890f5370c6c031f4ee8e5a25,G60.zip,system/j/Sound_21.mmf
+G60,Panasonic/G60/Sound_22.mmf,,,MTR1,227,c618,9bb7fcf1ff51f21f8dc0e93c1a2e570e5172800326ae562bac2d82d5c85b6073,G60.zip,system/j/Sound_22.mmf
+G60,Panasonic/G60/Sound_23.mmf,,,MTR1,227,5330,3b1c6d1fd1d0f43507c5d53e7d3b9a5c0e6d8905241ac6dfca5e03b3a8796998,G60.zip,system/j/Sound_23.mmf
+G60,Panasonic/G60/Sound_24.mmf,,,MTR1 MTR2,476,8fee,8fe18a37e57bc443f9a20d84357fc4daad89f229af657a92bf8ae6a1c5267e96,G60.zip,system/j/Sound_24.mmf
+G60,Panasonic/G60/Sound_25.mmf,,Camera3,ATR0,1831,8e42,805b2176454e94f29451be7355d9a5b98d1f99325b2ad02d9b890883ee7ed13e,G60.zip,system/j/Sound_25.mmf
+G60,Panasonic/G60/Sound_26.mmf,,SJ301,MTR1 MTR2 MTR3,513,9523,57c7a0fcb4d6e24a170778ed43d42215da41e673f6c82a2b25e0802d684fa775,G60.zip,system/j/Sound_26.mmf
+G60,Panasonic/G60/Sound_27.mmf,,SJ311 - Yeah -,MTR1 MTR2 ATR0,2086,0b38,ffe6f28c0b5cde0546dfb983eb83699622cb32c9dcbfcc1687322fbf918246ad,G60.zip,system/j/Sound_27.mmf
+G60,Panasonic/G60/Sound_28.mmf,,Click,ATR0,954,44b4,fb2ea11f210724540798b1e8a165acd75e08008a0d8ebdc0194441e8fa1eb323,G60.zip,system/j/Sound_28.mmf
+G60,Panasonic/G60/Sound_29.mmf,,Jump6,MMMG,910,07ce,592609d786d2d5b72755f6cb85d1fa1223ad7feaf80ce9e5acd6a4c416ce00ca,G60.zip,system/j/Sound_29.mmf
+G60,Panasonic/G60/Sound_30.mmf,,Jump5,MMMG,1208,5eee,a9f76228763d17a1edb2382ec306b4ad4510e79e4623ab140040fcbe69cd16db,G60.zip,system/j/Sound_30.mmf
+G60,Panasonic/G60/Sound_31.mmf,,Click02,MMMG,218,8cf2,8365876a985f041be2452bc3dad6e4897dff8fdf4b5833af49bddd3aef593912,G60.zip,system/j/Sound_31.mmf
+G60,Panasonic/G60/Sound_32.mmf,,Laser4,MMMG,805,47dc,31525bc0833bbd68a8fccf1f3975c2171a67417b21801b142772e811a0cbca06,G60.zip,system/j/Sound_32.mmf
+G60,Panasonic/G60/Sound_5.mmf,,Click01,MMMG,258,5b9d,7fc3689ffd449edf3f591cdecfdf10e2651b024581903faa7c89084b201a3904,G60.zip,system/j/Sound_5.mmf
+G60,Panasonic/G60/Sound_6.mmf,,Gun1,MMMG,228,60c2,134368c9fef2c08c495895ce32690af5284d9f3e7e368cf65dfd0b354b1f376a,G60.zip,system/j/Sound_6.mmf
+G60,Panasonic/G60/Sound_7.mmf,,,ATR0,8113,7a14,b68ddd3e7fd10e8bc6ea6d91d04ba4e477247cfde81b65b10e489c2d158f0956,G60.zip,system/j/Sound_7.mmf
+G60,Panasonic/G60/Sound_8.mmf,,Chirring of cicadas,MTR0,457,34fc,fa5a5d2f926a5fc495dfe8d40f288f293b10aa95bec144b009c1bbea06063a01,G60.zip,system/j/Sound_8.mmf
+G60,Panasonic/G60/Sound_9.mmf,,Jingle 3,MTR0,383,9681,36217fa36cdef92349aa02a16c7852d12a602fe6ba3c77b81e6ce5a36f99472c,G60.zip,system/j/Sound_9.mmf
+G70,Panasonic/G70/Blumen Walzer.mmf,,,MTR5,6049,aee3,9f8fdb42d03da0d8aebb92e2353edd5b1deb962cf15b7097a050d1166a867148,G70.zip,Blumen Walzer.mmf
+G70,Panasonic/G70/Bongo Beauty.mmf,,,MTR5,11171,72f8,3c3a2b978b5cbb6f217bc154c404b46bfd7577243d2bd02b5249d283b51522be,G70.zip,Bongo Beauty.mmf
+G70,Panasonic/G70/Brush Up.mmf,,,MTR5,13993,22d5,ee2e9f62cfecd4cbb62847fd8a4d23fadb2569e04f69888a3c90a046337bb2be,G70.zip,Brush Up.mmf
+G70,Panasonic/G70/Burning Heart.mmf,,,MTR5,13608,cba7,91ec4437a33e8c0fdec7415b0cb38bcef76676aef932dd3f6580a837c2e8a366,G70.zip,Burning Heart.mmf
+G70,Panasonic/G70/Cartoon Trance.mmf,,,MTR5,12437,a64c,6b53b9ce1b19c35be50afa203456a558849a8ea61a976b03028450f502b8f992,G70.zip,Cartoon Trance.mmf
+G70,Panasonic/G70/Death of 80's.mmf,,,MTR5,8431,dedf,dc81185bf70a7103938f4fd383f0c456745279760f915a0052737a254b2b1080,G70.zip,Death of 80's.mmf
+G70,Panasonic/G70/Downer YYY.mmf,,,MTR5,13447,3a8e,6a5f9ddad682d9380105034085853f65a8b0437cd22dacc791cb2bce1fbb1fa8,G70.zip,Downer YYY.mmf
+G70,Panasonic/G70/Explosion of Planet.mmf,,,MTR5,11017,46fa,d89575015d82f4319ecece3d675036d04853ce54f1ef89f528b6bb1e6ebc8894,G70.zip,Explosion of Planet.mmf
+G70,Panasonic/G70/Fields.mmf,,,MTR5,14354,f6d0,b37d80ccb990277610cea29b714bc5f0137e42f6298a688280456f928caee0b6,G70.zip,Fields.mmf
+G70,Panasonic/G70/Generate Garage.mmf,,,MTR5,7404,a888,bb07e304bbe49ed85f42dc93de7a84eec63e4588301088c39826c8499f2388fa,G70.zip,Generate Garage.mmf
+G70,Panasonic/G70/Moldau.mmf,,,MTR5,3527,6c61,ce5f116b579bc4c5f7666054602be26a9f447b8aebb602c9be70082beb4f4252,G70.zip,Moldau.mmf
+G70,Panasonic/G70/My Sweet Town.mmf,,,MTR5,12123,cfbf,d477b7b94db0bbed7ab2a2b56b3d040eb4c0773e425237c193640ea1248a43d4,G70.zip,My Sweet Town.mmf
+G70,Panasonic/G70/Ringing Type 1.mmf,,,MTR5,405,ddc0,9af50c1114e263f4300aa5503157a90742e18cfcff7156fdcc3a5f1e65fe4119,G70.zip,Ringing Type 1.mmf
+G70,Panasonic/G70/Ringing Type 2.mmf,,,MTR5,444,c1e1,3209c67d3676ef2b7d8da579409de02445d0752b57e91dd5fa2038d1ec149bb3,G70.zip,Ringing Type 2.mmf
+G70,Panasonic/G70/Ringing Type 3.mmf,,,MTR5,385,aa99,2ed53a4e5cce5c994ec82085133ffb08c1d10453b715396aa71fb6dee4608198,G70.zip,Ringing Type 3.mmf
+G70,Panasonic/G70/Steppers.mmf,,,MTR5,9182,422b,d0af92b096d0cc4fcb94b2e05c6daa1f0247246351ac7e0c717407d10c5544a8,G70.zip,Steppers.mmf
+G70,Panasonic/G70/Straight Way.mmf,,,MTR5,11101,1efd,d2fb6d5b5d22ea4d3bbfa983bb0ba4fb5fb54c96c619ccf69f32c718f6bef54e,G70.zip,Straight Way.mmf
+G70,Panasonic/G70/Sunlight.mmf,,,MTR5,9538,688a,5cc2a5ab6d263dc14e0b0590aad6ab65ca0d16c2117d813b11f07707cfa4c214,G70.zip,Sunlight.mmf
+G70,Panasonic/G70/Sunny Day.mmf,,,MTR5,11103,d759,7bb9f219ca45d76b1c0a3cb66f41062d6a6697ad1c72dfa836331f204cab1c5b,G70.zip,Sunny Day.mmf
+G70,Panasonic/G70/The Cape of Love.mmf,,,MTR5,13568,570c,4254fc7854fe1386f5a47dc15ea517a2e1fce7c27c09ab2302a3986c31a3512f,G70.zip,The Cape of Love.mmf

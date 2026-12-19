@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.mmf binary
+*.csv text eol=lf

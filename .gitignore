@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.cpk
+*.rff
+*.rel
+*.exe
+*.rar
+*.bin
+*.zip
+/sources/
+/dist/
+/rebuilt/
+/rebuilt-x70/
+.DS_Store
+Thumbs.db
